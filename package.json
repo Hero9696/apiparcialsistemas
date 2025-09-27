@@ -1,0 +1,49 @@
+{
+  "name": "cadep-api",
+  "version": "1.0.0",
+  "description": "API REST para sistema de apadrinamientos CADEP",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "setup": "node setup.js",
+    "verify": "node verify-system.js",
+    "test": "node test-api.js",
+    "test:donations": "node test-donations.js",
+    "test:donations:full": "node test-donations.js --full",
+    "test:donations:simulate": "node test-donations.js --simulate",
+    "test:donations:all": "node test-donations.js --all",
+    "examples": "node donation-examples.js",
+    "examples:basic": "node donation-examples.js --basic",
+    "examples:advanced": "node donation-examples.js --advanced",
+    "test:health": "curl http://localhost:3000/health",
+    "test:patients": "curl http://localhost:3000/api/patients",
+    "db:example": "mysql -u root -p db_cadep < example-data.sql"
+  },
+  "keywords": [
+    "cadep",
+    "api",
+    "apadrinamiento",
+    "donaciones"
+  ],
+  "author": "Tu nombre",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.12.2",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "form-data": "^4.0.4",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.0.2",
+    "mysql2": "^3.6.3",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

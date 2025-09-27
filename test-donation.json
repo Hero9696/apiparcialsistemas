@@ -1,0 +1,17 @@
+{
+  "amount": 100.50,
+  "currency": "GTQ",
+  "donorData": {
+    "name": "Juan",
+    "lastName": "Pérez",
+    "email": "juan.perez@example.com",
+    "country": "Guatemala",
+    "zipcode": "01001",
+    "state": "Guatemala",
+    "address": "Zona 1, Ciudad de Guatemala",
+    "city": "Guatemala"
+  },
+  "donationType": "general",
+  "paymentMethod": "credit_card",
+  "notes": "Donación de prueba para testing del API"
+}
